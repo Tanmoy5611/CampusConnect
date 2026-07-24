@@ -10,7 +10,7 @@ Important classes:
 | --- | --- |
 | `SecurityConfig` | Main security filter chain |
 | `ProvisioningUserService` | Loads Google user info, creates or updates `Member`, adds authorities |
-| `GoogleCloudOrganizationDomainAuthorizationRequestResolver` | Adds the `hd=kdg.be` authorization request parameter |
+| `GoogleCloudOrganizationDomainAuthorizationRequestResolver` | Adds an optional Google hosted-domain authorization request parameter |
 | `CurrentUserService` | Resolves the authenticated application `Member` |
 | `AccountStatusAccessFilter` | Blocks disabled accounts |
 | `UserSessionService` | Expires sessions after status or role changes |
@@ -32,7 +32,7 @@ All other routes require authentication unless covered by Spring Security login/
 
 1. The user opens a protected page.
 2. Spring Security redirects to Google login.
-3. The app sends `hd=kdg.be` as a hosted-domain hint.
+3. The app can send a hosted-domain hint for organization-managed login flows.
 4. Google returns an OIDC user.
 5. `ProvisioningUserService` builds an application `originalId`.
 6. Existing member is loaded or a new `Member` is created.

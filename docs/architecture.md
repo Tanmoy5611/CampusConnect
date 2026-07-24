@@ -82,8 +82,8 @@ Examples:
 
 | Service | Responsibility |
 | --- | --- |
-| `ActivityService` | Activity visibility, creation, deletion, KdG activity checks |
-| `ActivityPolicyService` | Activity visibility and KdG-created activity policy |
+| `ActivityService` | Activity visibility, creation, deletion, and managed activity checks |
+| `ActivityPolicyService` | Activity visibility and organization-managed activity policy |
 | `AdminService` | Admin lookup helpers |
 | `AnalyticsService` | User/admin analytics and CO2 calculations |
 | `ConversationService` | Direct, travel group, and custom group chat membership |
@@ -142,4 +142,3 @@ Templates:
 - Full pages live in `src/main/resources/templates`.
 - Shared parts live in `src/main/resources/templates/fragments`.
 - Error pages live in `src/main/resources/templates/error`.
-

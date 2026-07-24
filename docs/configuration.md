@@ -56,7 +56,7 @@ The app uses Google OIDC.
 | `spring.security.oauth2.client.provider.google.issuer-uri` | `https://accounts.google.com` |
 | `spring.security.oauth2.client.provider.google.user-name-attribute` | `sub` |
 
-`GoogleCloudOrganizationDomainAuthorizationRequestResolver` adds `hd=kdg.be` to the Google authorization request. This is a Google hosted-domain hint for the login screen.
+`GoogleCloudOrganizationDomainAuthorizationRequestResolver` can add a Google hosted-domain hint to the authorization request for organization-managed login flows.
 
 ## De Lijn Settings
 
